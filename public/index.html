@@ -7,7 +7,7 @@ main{flex:1;padding:20px;display:flex;flex-direction:column}
 #out{flex:1;border:1px solid #ccc;padding:16px;overflow-y:auto;line-height:1.6}</style><script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body><aside><h3 style="color:#fbbf24;margin:0">The Lady Assistant</h3><div id="links" style="font-size:12px"></div></aside>
-<main><div id="out">Ask a TACE question below.</div>
+<main><div id="out">Ask a question about The Lady App.</div>
 <form id="f" style="display:flex;gap:8px;margin-top:10px"><input id="q" style="flex:1;padding:8px" required><button id="b" style="padding:8px 16px">Inquire</button></form></main>
 <script>
 function fmt(t){return t.split("**").map((v,i)=>i%2?"<b>"+v+"</b>":v).join("").split(String.fromCharCode(10)).join("<br>");}
