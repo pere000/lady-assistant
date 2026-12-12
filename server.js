@@ -9,15 +9,9 @@ const H = ['https:/', 'raw' + '.githubusercontent.com', 'pere000', 'pretace', 'm
 const API = ['https:/', 'openrouter.ai', 'api', 'v1'].join('/');
 
 const FILES = [
-  ['TACE Ens, Intellect, Aesthesis & Intelligence Discovery Record', 'Authoritative Source', H + '/book/TACE_ENS_INTELLECT_AESTHESIS_INTELLIGENCE_DISCOVERIES.md'],
-  ['TACE Book (Parts I–VII)', 'Authoritative Treatise', H + '/book/TACE_Book.md'],
-  ['Philosophical Constitution', 'Canonical', H + '/constitution/TACE_PHILOSOPHICAL_CONSTITUTION_UPDATED_1788571938433.md'],
-  ['Semantic Constitution', 'Canonical', H + '/constitution/TACE_SEMANTIC_CONSTITUTION_UPDATED_1788571938433.md'],
-  ['Tetrahedral Architecture', 'Canonical', H + '/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md'],
-  ['Architectural Axioms', 'Living Document', H + '/architecture/TACE_ARCHITECTURAL_AXIOMS_UPDATED_1788571938433.md'],
-  ['Constitution AI Summary', 'Reference', H + '/constitution/TACE_AI_CONSTITUTION_REFERENCE_SUMMARY.md'],
-  ['Architecture AI Summary', 'Reference', H + '/architecture/TACE_AI_ARCHITECTURE_REFERENCE_SUMMARY.md'],
-  ['TACE Glossary', 'Reference', H + '/taceDoc/TACE_AI_CONCEPTS.txt']
+  ['The Lady user guide', 'Guide', 'https://raw.githubusercontent.com/pere000/mary/main/thelady/htm/ladyUserGuide.html'],
+  ['Installation guide', 'Guide', 'https://raw.githubusercontent.com/pere000/mary/main/install.html'],
+  ['Guide for AI assistants', 'Guide', 'https://raw.githubusercontent.com/pere000/mary/main/MARY_AI_GUIDE.md']
 ];
 let cache = null;
 let cacheAt = 0;
