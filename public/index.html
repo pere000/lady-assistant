@@ -1,4 +1,4 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><title>TACE Advisor</title>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>The Lady Assistant</title>
 <style>body{margin:0;font-family:sans-serif;display:flex;height:100vh}
 aside{width:270px;background:#1c1917;color:#fff;padding:16px}
 .src{background:#292524;padding:8px;border-radius:6px;margin-top:8px}
@@ -6,11 +6,11 @@ aside{width:270px;background:#1c1917;color:#fff;padding:16px}
 main{flex:1;padding:20px;display:flex;flex-direction:column}
 #out{flex:1;border:1px solid #ccc;padding:16px;overflow-y:auto;line-height:1.6}</style><script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
-<body><aside><h3 style="color:#fbbf24;margin:0">TACE Advisor</h3><div id="links" style="font-size:12px"></div></aside>
+<body><aside><h3 style="color:#fbbf24;margin:0">The Lady Assistant</h3><div id="links" style="font-size:12px"></div></aside>
 <main><div id="out">Ask a TACE question below.</div>
 <form id="f" style="display:flex;gap:8px;margin-top:10px"><input id="q" style="flex:1;padding:8px" required><button id="b" style="padding:8px 16px">Inquire</button></form></main>
 <script>
 function fmt(t){return t.split("**").map((v,i)=>i%2?"<b>"+v+"</b>":v).join("").split(String.fromCharCode(10)).join("<br>");}
-fetch("/api/sources").then(r=>r.json()).then(s=>{links.innerHTML=s.map(x=>`<div class="src"><b>${x.title}</b><br><a href="${x.url}" target="_blank">Download .md</a></div>`).join("");});
+fetch("/api/sources").then(r=>r.json()).then(s=>{links.innerHTML=s.map(x=>`<div class="src"><b>${x.title}</b><br><a href="${x.url}" target="_blank">Open document.</a></div>`).join("");});
 f.onsubmit=async e=>{e.preventDefault();b.disabled=true;out.innerHTML="Thinking...";const r=await fetch("/api/inquire",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q.value})});const d=await r.json();out.innerHTML=r.ok?marked.parse(d.text):`<p style="color:red">${d.error}</p>`;b.disabled=false;};
 </script></body></html>
