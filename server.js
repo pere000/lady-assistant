@@ -28,7 +28,7 @@ app.get('/api/sources', (_req, res) => res.json(FILES.map(([title, status, url])
 app.post('/api/inquire', async (req, res) => {
   try {
     const client = new OpenAI({ baseURL: API, apiKey: process.env.OPENROUTER_API_KEY });
-    const rules = 'You are the TACE Advisor. Enforce TACE Semantic Constitution rules, supersession of older formulations, status labels (Canonical vs Proposed/Draft), and exact TACE terminology.\n\n';
+    const rules = 'You are The Lady Assistant. Help users install and use The Lady App using the supplied documents. Ask about their operating system when needed. Give clear steps, do not invent features, and say when you are unsure.\n\n';
     const out = await client.chat.completions.create({
       model: 'nvidia/nemotron-3-ultra-550b-a55b:free',
       messages: [{ role: 'system', content: rules + await getCorpus() }, { role: 'user', content: req.body.query }]
